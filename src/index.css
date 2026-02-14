@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "technoverse";
+    src: url("./assets/font/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf");
+}
+
+body{
+    font-family: "technoverse";
+    background-color: oklch(96.7% 0.001 286.375);
+}
